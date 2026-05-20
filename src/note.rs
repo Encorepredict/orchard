@@ -59,7 +59,7 @@ impl Rho {
     ///
     /// [`Action`]: crate::action::Action
     #[cfg_attr(feature = "unstable-voting-circuits", visibility::make(pub))]
-    pub(crate) fn from_nf_old(nf: Nullifier) -> Self {
+    pub fn from_nf_old(nf: Nullifier) -> Self {
         Rho(nf.inner())
     }
 

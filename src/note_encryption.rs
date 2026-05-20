@@ -82,7 +82,8 @@ where
 /// Orchard-specific note encryption logic.
 #[derive(Debug)]
 pub struct OrchardDomain {
-    rho: Rho,
+    /// rho for domain
+    pub rho: Rho,
 }
 
 impl memuse::DynamicUsage for OrchardDomain {
